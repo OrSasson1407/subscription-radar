@@ -1,4 +1,4 @@
-body { font-family: Arial, sans-serif; padding: 24px; text-align: right; }
+﻿body { font-family: Arial, sans-serif; padding: 24px; text-align: right; }
 button { padding: 8px 16px; cursor: pointer; }
 table { width: 100%; border-collapse: collapse; margin-top: 16px; }
 th, td { border: 1px solid #ccc; padding: 8px; text-align: right; font-size: 14px; }
@@ -10,3 +10,54 @@ th { background: #f0f0f0; }
 .patternBadge.monthly { background: #cfe8ff; }
 .patternBadge.yearly { background: #ffe8b3; }
 .patternBadge.weekly { background: #d9f7be; }
+
+.topBar { display: flex; justify-content: space-between; align-items: center; }
+.topBar a { font-size: 13px; color: #2563eb; text-decoration: none; }
+.topBar a:hover { text-decoration: underline; }
+
+.actionsRow { display: flex; gap: 8px; margin-top: 8px; }
+.secondaryBtn { background: #fff; border: 1px solid #2563eb; color: #2563eb; }
+
+.summaryBox {
+  margin-top: 16px;
+  padding: 12px 16px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+}
+.summaryTotals { display: flex; gap: 16px; flex-wrap: wrap; margin-top: 4px; }
+.summaryTotals .totalPill {
+  background: #2563eb;
+  color: #fff;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 13px;
+}
+
+.confidenceBadge { padding: 2px 6px; border-radius: 4px; font-size: 11px; }
+.confidenceBadge.high { background: #d9f7be; color: #237804; }
+.confidenceBadge.medium { background: #ffe8b3; color: #874d00; }
+.confidenceBadge.low { background: #ffd6d6; color: #a8071a; }
+
+.serviceNameInput {
+  border: 1px solid transparent;
+  background: transparent;
+  font-size: 14px;
+  width: 100%;
+  text-align: right;
+}
+.serviceNameInput:hover, .serviceNameInput:focus {
+  border-color: #ccc;
+  background: #fff;
+}
+
+.manualSection { margin-top: 32px; }
+.manualSection form { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 12px; }
+.manualSection input, .manualSection select {
+  padding: 6px 8px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 13px;
+}
+.deleteManualBtn { background: transparent; color: #dc2626; padding: 2px 8px; }
+.hint { font-size: 13px; color: #6b7280; }

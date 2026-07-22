@@ -1,0 +1,39 @@
+﻿<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <title>הגדרות - Subscription Radar</title>
+  <link rel="stylesheet" href="options.css" />
+</head>
+<body>
+  <h1>הגדרות Subscription Radar</h1>
+
+  <section>
+    <h2>שולחים מותאמים אישית</h2>
+    <p class="hint">הוסף דומיין ושם שירות עבור מנויים שלא זוהו אוטומטית (למשל: mycloud.co.il → My Cloud).</p>
+    <form id="senderForm">
+      <input type="text" id="senderDomain" placeholder="דומיין, למשל example.com" required />
+      <input type="text" id="senderName" placeholder="שם השירות" required />
+      <button type="submit">הוסף</button>
+    </form>
+    <table id="senderTable">
+      <thead><tr><th>דומיין</th><th>שם שירות</th><th></th></tr></thead>
+      <tbody id="senderBody"></tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>מילות מפתח מותאמות אישית</h2>
+    <p class="hint">מילים או ביטויים נוספים לחיפוש בג'ימייל (בנוסף לברירת המחדל).</p>
+    <form id="keywordForm">
+      <input type="text" id="keywordInput" placeholder="מילת מפתח או ביטוי" required />
+      <button type="submit">הוסף</button>
+    </form>
+    <ul id="keywordList"></ul>
+  </section>
+
+  <p id="savedNote" class="saved-note"></p>
+
+  <script src="options.js"></script>
+</body>
+</html>
