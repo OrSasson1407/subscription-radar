@@ -1,0 +1,12 @@
+body { font-family: Arial, sans-serif; padding: 24px; text-align: right; }
+button { padding: 8px 16px; cursor: pointer; }
+table { width: 100%; border-collapse: collapse; margin-top: 16px; }
+th, td { border: 1px solid #ccc; padding: 8px; text-align: right; font-size: 14px; }
+th { background: #f0f0f0; }
+.markBtn { margin-inline-end: 4px; padding: 4px 8px; font-size: 12px; }
+.markBtn.yes.selected { background: #4caf50; color: white; }
+.markBtn.no.selected { background: #d9534f; color: white; }
+.patternBadge { padding: 2px 6px; border-radius: 4px; font-size: 12px; }
+.patternBadge.monthly { background: #cfe8ff; }
+.patternBadge.yearly { background: #ffe8b3; }
+.patternBadge.weekly { background: #d9f7be; }

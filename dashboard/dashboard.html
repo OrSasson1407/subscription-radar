@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>Subscription Radar - דשבורד</title>
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+  <h1>Subscription Radar - דשבורד מלא</h1>
+  <button id="scanNow">סרוק שנה אחורה</button>
+  <p id="scanStatus">לא נסרק עדיין</p>
+
+  <h2>מועמדים למנוי (דפוס חוזר זוהה)</h2>
+  <table id="candidatesTable" style="display:none">
+    <thead>
+      <tr>
+        <th>שירות</th>
+        <th>שולח</th>
+        <th>דפוס</th>
+        <th>מרווח ממוצע (ימים)</th>
+        <th>מס' הודעות</th>
+        <th>סכום (אם נמצא)</th>
+        <th>הודעה אחרונה</th>
+        <th>זה באמת מנוי?</th>
+      </tr>
+    </thead>
+    <tbody id="candidatesBody"></tbody>
+  </table>
+
+  <details>
+    <summary style="cursor:pointer; margin-top:24px">הצג גם התאמות לא סדירות / חד-פעמיות (כנראה לא מנוי)</summary>
+    <table id="othersTable" style="display:none">
+      <thead>
+        <tr>
+          <th>שירות</th>
+          <th>שולח</th>
+          <th>מס' הודעות</th>
+          <th>הודעה אחרונה</th>
+        </tr>
+      </thead>
+      <tbody id="othersBody"></tbody>
+    </table>
+  </details>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>
